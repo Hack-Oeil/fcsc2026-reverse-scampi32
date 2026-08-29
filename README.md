@@ -1,4 +1,4 @@
-# FCSC 2025 scampi32
+# FCSC 2026 scampi32
 
 Notre développeur a malencontreusement égaré sa clef de licence. Saurez-vous la retrouver ? Note : nCPU demande à ce que PyTorch soit installé.
 
